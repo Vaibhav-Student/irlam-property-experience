@@ -1,0 +1,9 @@
+/* Landing / Home Page styles (Stitch: Customer Website — Home) */
+
+.home-fav-icon--filled {
+  font-variation-settings: 'FILL' 1;
+}
+
+.home-fav-icon--outline {
+  font-variation-settings: 'FILL' 0;
+}
