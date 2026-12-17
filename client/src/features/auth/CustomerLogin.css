@@ -1,0 +1,74 @@
+/* Customer Login page styles (Stitch: customer_login) */
+
+/* Left-panel stats row */
+.login-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #456b8a;
+}
+.login-stats__item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.login-stats__value {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 600;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+.login-stats__label {
+  font-size: 12px;
+  line-height: 18px;
+  color: #eaf1ff;
+}
+
+/* Remember me / Forgot password row */
+.login-remember-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.login-remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 21px;
+  color: #202b38;
+}
+.login-forgot {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+  font-weight: 600;
+  color: #142b45;
+  text-decoration: underline;
+}
+.login-forgot:hover {
+  color: #456b8a;
+}
+
+/* "Don't have an account yet?" note */
+.login-create {
+  padding-top: 16px;
+  border-top: 1px solid #e0e2ea;
+  text-align: center;
+}
+.login-create__text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 21px;
+  color: #6b7280;
+}

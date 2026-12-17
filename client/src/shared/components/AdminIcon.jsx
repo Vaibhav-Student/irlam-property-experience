@@ -1,0 +1,51 @@
+const paths = {
+  favorite:'M12 21 3 12C-2 5 7 0 12 6 17 0 26 5 21 12Z',
+  person:'M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21v-2a8 6 0 0 1 16 0v2Z',
+  compare:'M3 4h7v16H3zM14 4h7v16h-7z',
+  store:'M4 10v11h16V10M2 10l3-7h14l3 7zM9 21v-7h6v7',
+
+  dashboard:'M3 3h7v9H3zM14 3h7v5h-7zM3 16h7v5H3zM14 12h7v9h-7z',
+  home_work:'M3 10l9-7 9 7v11H3zM9 21v-8h6v8',
+  add_home:'M3 10l9-7 9 7v11H3zM12 11v6m-3-3h6',
+  category:'M12 2l5 8H7zM3 14h7v7H3zM21 17.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0',
+  group:'M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M17 5a3.5 3.5 0 0 1 0 7m1 3q4 1 4 6',
+  key:'M14 14a6 6 0 1 0-4-4L3 17v4h4v-3h3v-2zM16 8h.1',
+  badge:'M3 5h18v14H3zM12 10a2 2 0 1 1-4 0 2 2 0 1 1 4 0M6 16q4-6 8 0m1-6h3m-3 4h3',
+  mail:'M2 5h20v14H2zM2 6l10 8L22 6',
+  calendar_today:'M3 5h18v16H3zM7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5',
+  calendar_month:'M3 5h18v16H3zM7 3v4m10-4v4M3 10h18M7 14h1m3 0h1m3 0h1M7 17h1m3 0h1',
+  request_quote:'M5 2h10l4 4v16H5zM14 2v5h5M9 17h6m-6-4h5m1-3a3 3 0 0 0-5 2v5',
+  article:'M4 3h16v18H4zM8 8h8m-8 4h8m-8 4h4',
+  post_add:'M4 3h12v5M4 3v18h12v-4M9 12h12m-4-4v8',
+  quiz:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 5 2q-2 1-2 3m0 3h.1',
+  reviews:'M12 3l3 6 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z',
+  map:'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15',
+  web:'M2 4h20v16H2zM2 9h20M9 9v11',
+  gavel:'M12 3v18m-5 0h10M3 6h18M6 6l-4 9q4 4 8 0zm12 0-4 9q4 4 8 0z',
+  analytics:'M3 3v18h18M8 16v-5m5 5V5m5 11V9',
+  shield:'M12 2l8 3v6q0 7-8 11-8-4-8-11V5zM8 11l3 3 5-5',
+  settings:'M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0M8 4l1-2h6l1 2 3 1 3 5-2 2 2 3-3 5h-3l-1 2H9l-1-2H5l-3-5 2-3-2-2 3-5z',
+  external:'M14 3h7v7m0-7L10 14m0-9H4v15h15v-6',
+  logout:'M11 3H4v18h7m-1-9h12m-5-5 5 5-5 5',
+  add:'M4 12h16M12 4v16', delete:'M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7',
+  edit:'M4 16 17 3l4 4L8 20l-5 1zM14 6l4 4',
+  visibility:'M2 12Q12-3 22 12 12 27 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+  warning:'M12 3 2 21h20ZM12 9v5m0 3v.5', location_on:'M12 22Q-3 5 12 2q15 3 0 20ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+  image:'M3 3h18v18H3ZM3 18l6-7 4 4 3-3 5 5M15 7h1', straighten:'M2 8h20v8H2ZM6 8v4m4-4v2m4-2v4m4-4v2',
+  publish:'M5 10l7-7 7 7M12 3v14M3 17v4h18v-4', save:'M4 3h13l4 4v14H4ZM8 3v6h8V3M8 21v-8h9v8',
+  check_circle:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M7 12l4 4 6-8',
+  moon:'M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z',
+  down:'M6 9l6 6 6-6',
+  sun:'M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1',
+  menu:'M3 6h18M3 12h18M3 18h18', close:'M5 5l14 14M19 5L5 19',
+  search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0m-2 5 6 6',
+  plus:'M12 4v16M4 12h16', arrow:'M5 12h14m-6-6 6 6-6 6',
+  download:'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',
+  print:'M6 8V3h12v5M6 17H2V8h20v9h-4M6 13h12v8H6z',
+};
+export default function AdminIcon({ name, size=18 }) {
+  return <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+    <path d={paths[name] || paths.group} />
+  </svg>;
+}

@@ -1,0 +1,316 @@
+/* Add New Property page styles — working form posting to
+   POST /api/admin/properties (see pages/AddNewProperty.jsx). */
+
+.addprop-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px;
+  border-bottom: 1px solid var(--line);
+  background:var(--surface);
+}
+.addprop-crumb {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0 0 4px;
+}
+.addprop-title {
+  font-family: inherit;
+  font-size: 32px;
+  line-height: 38px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+.addprop-subtitle {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 4px 0 0;
+}
+.addprop-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1024px;
+}
+.addprop-alert {
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.addprop-alert--error {
+  border: 1px solid #dc2626;
+  background: #ffedea;
+  color: #93000b;
+}
+.addprop-alert--success {
+  border: 1px solid #16a34a;
+  background: #e8f8ee;
+  color: #005320;
+}
+.addprop-card {
+  background:var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(20, 43, 69, 0.06);
+}
+.addprop-card__title {
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.addprop-card__title .material-symbols-outlined {
+  color: #c6a15b;
+  font-size: 22px;
+}
+.addprop-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+@media (min-width: 640px) {
+  .addprop-grid--2 { grid-template-columns: repeat(2, 1fr); }
+  .addprop-grid--3 { grid-template-columns: repeat(3, 1fr); }
+}
+.addprop-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.addprop-field__label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  color: var(--ink);
+}
+.addprop-field__label span {
+  color: #dc2626;
+}
+.addprop-input,
+.addprop-select,
+.addprop-textarea {
+  width: 100%;
+  border: 1px solid #c4c6ce;
+  border-radius: 8px;
+  background:var(--surface);
+  padding: 10px 14px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: var(--ink);
+  box-sizing: border-box;
+}
+.addprop-input:focus,
+.addprop-select:focus,
+.addprop-textarea:focus {
+  border-color: var(--ink);
+  box-shadow: 0 0 0 2px #c6a15b;
+  outline: none;
+}
+.addprop-input--error {
+  border-color: #dc2626;
+}
+.addprop-field__hint {
+  font-size: 12px;
+  color: var(--muted);
+}
+.addprop-checks {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (min-width: 640px) {
+  .addprop-checks { grid-template-columns: repeat(2, 1fr); }
+}
+.addprop-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--ink);
+  cursor: pointer;
+}
+.addprop-check input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--ink);
+  cursor: pointer;
+}
+.addprop-upload {
+  border: 2px dashed #c4c6ce;
+  border-radius: 12px;
+  padding: 28px 16px;
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: #456b8a;
+  background: var(--hover);
+  transition: border-color 150ms ease-out, background 150ms ease-out;
+}
+.addprop-upload:hover {
+  border-color: var(--ink);
+  background: var(--hover);
+}
+.addprop-upload .material-symbols-outlined {
+  font-size: 36px;
+}
+.addprop-upload__main {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.addprop-upload__sub {
+  font-size: 12px;
+  color: var(--muted);
+}
+.addprop-previews {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+@media (min-width: 768px) {
+  .addprop-previews { grid-template-columns: repeat(4, 1fr); }
+}
+.addprop-preview {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.addprop-preview img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+}
+.addprop-preview__remove {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: none;
+  background: rgba(220, 38, 38, 0.92);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.addprop-preview__remove .material-symbols-outlined {
+  font-size: 14px;
+}
+.addprop-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-end;
+  padding-bottom: 24px;
+}
+.addprop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 150ms ease-out;
+}
+.addprop-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+.addprop-btn--draft {
+  background:var(--surface);
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.addprop-btn--draft:hover:not(:disabled) {
+  background: var(--hover);
+}
+.addprop-btn--publish {
+  background:var(--primary);
+  color: #ffffff;
+}
+.addprop-btn--publish:hover:not(:disabled) {
+  background: #456b8a;
+}
+.addprop-btn .material-symbols-outlined {
+  font-size: 18px;
+}
+.addprop-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(20, 43, 69, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.addprop-modal {
+  background:var(--surface);
+  border-radius: 16px;
+  padding: 28px;
+  width: min(520px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 20px 50px rgba(20, 43, 69, 0.35);
+  font-family: 'Inter', sans-serif;
+}
+.addprop-modal__icon {
+  font-size: 40px;
+  color: #16a34a;
+}
+.addprop-modal__title {
+  font-family: inherit;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+.addprop-modal__text {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink);
+  margin: 0;
+}
+.addprop-modal__summary {
+  background: var(--hover);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 13px;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.addprop-modal__actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
