@@ -1,4 +1,0 @@
-.saved-card__actions {display:flex;align-items:center;gap:12px;width:100%;flex-wrap:wrap;margin-top:auto;padding-top:16px;font-size:13px}
-.saved-card__actions .saved-remove {margin-left:auto;padding:7px 10px}
-.saved-empty {display:grid;justify-items:center;gap:16px;text-align:center;background:var(--surface);padding:50px 20px;border-radius:var(--radius);border:1px solid var(--line)}
-.saved-empty svg {color:var(--accent)}
